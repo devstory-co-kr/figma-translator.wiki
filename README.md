@@ -20,7 +20,9 @@ https://github.com/devstory-co-kr/figma-translator/assets/26322627/04b662b6-9caa
 - Support Templates
   - iOS
     - iPhone 5.5 : `1242 x 2208`
+    - iPhone 6.5 : `1284 x 2778`
     - iPad 12.9 2nd generation : `2048 x 2732`
+    - iPad 12.9 3nd generation : `2048 x 2732`
   - Android
     - Grapic Image : `1024 x 500`
     - Phone : `1242 x 2208`
