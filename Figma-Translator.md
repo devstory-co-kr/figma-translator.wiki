@@ -5,10 +5,9 @@ This is a plugin that creates translation and store templates.
 - `Translate` : Translates all strings in the selected frame using Google Translator.
 - `Create Templates` : Create android and ios store templates.
 
-https://github.com/devstory-co-kr/figma-translator/assets/26322627/c7a1cbf2-0ec4-40f7-9ae0-a15ad4520df3
-
 ## Commands
 ### Translate
+https://github.com/devstory-co-kr/figma-translator/assets/26322627/124b5082-1a28-44ac-845c-dad4286b5a56
 - To be translated, the frame name must contain a [language code](https://gist.github.com/nero-angela/89d61a06e3089076f2e85b189dfe393a).
 - It uses Google Translator and has an internal caching function implemented.
 - Free translators have hourly limitations.
@@ -17,6 +16,7 @@ https://github.com/devstory-co-kr/figma-translator/assets/26322627/c7a1cbf2-0ec4
 - If you use the `Auto Size` function, the font size is automatically reduced even if the characters become longer after translation, so you can keep the number of lines constant.
 
 ### Create templates
+https://github.com/devstory-co-kr/figma-translator/assets/26322627/2121299b-6e3d-4dc1-822f-4df025559b34
 - The frame name is created according to the folder structure supported by fastlane.
 - After exporting the template, you can easily place it in the fastlane folder using the [`rsync`](https://www.geeksforgeeks.org/rsync-command-in-linux-with-examples/) command.
 - Support Templates
